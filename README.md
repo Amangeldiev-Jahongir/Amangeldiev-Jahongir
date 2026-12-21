@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="snow.svg" width="100%" />
+ <img src="https://raw.githubusercontent.com/Amangeldiev-Jahongir/Amangeldiev-Jahongir/main/snow.svg" width="100%" />
 </p>
 
 ## 👋 Men haqimda
