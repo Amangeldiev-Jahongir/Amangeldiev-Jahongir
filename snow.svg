@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="160" viewBox="0 0 800 160">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b1026"/>
+      <stop offset="1" stop-color="#1b3a5c"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="160" rx="14" fill="url(#bg)"/>
+  <text x="400" y="80" text-anchor="middle" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="#ffd54a">Yangi 2027 yil muborak!</text>
+  <text x="400" y="116" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#ffffff">Omad, sog'lik va yangi marralar tilayman</text>
+  <circle cx="40" cy="-5" r="3" fill="#fff"><animate attributeName="cy" from="-5" to="165" dur="6s" begin="0s" repeatCount="indefinite"/></circle>
+  <circle cx="110" cy="-5" r="2" fill="#fff"><animate attributeName="cy" from="-5" to="165" dur="5s" begin="-2s" repeatCount="indefinite"/></circle>
+  <circle cx="180" cy="-5" r="4" fill="#fff"><animate attributeName="cy" from="-5" to="165" dur="7s" begin="-4s" repeatCount="indefinite"/></circle>
+  <circle cx="250" cy="-5" r="2" fill="#fff"><animate attributeName="cy" from="-5" to="165" dur="5s" begin="-1s" repeatCount="indefinite"/></circle>
+  <circle cx="320" cy="-5" r="3" fill="#fff"><animate attributeName="cy" from="-5" to="165" dur="6s" begin="-3s" repeatCount="indefinite"/></circle>
+  <circle cx="390" cy="-5" r="2" fill="#fff"><animate attributeName="cy" from="-5" to="165" dur="4s" begin="-2s" repeatCount="indefinite"/></circle>
+  <circle cx="460" cy="-5" r="4" fill="#fff"><animate attributeName="cy" from="-5" to="165" dur="7s" begin="-5s" repeatCount="indefinite"/></circle>
+  <circle cx="530" cy="-5" r="3" fill="#fff"><animate attributeName="cy" from="-5" to="165" dur="6s" begin="-1s" repeatCount="indefinite"/></circle>
+  <circle cx="600" cy="-5" r="2" fill="#fff"><animate attributeName="cy" from="-5" to="165" dur="5s" begin="-3s" repeatCount="indefinite"/></circle>
+  <circle cx="670" cy="-5" r="3" fill="#fff"><animate attributeName="cy" from="-5" to="165" dur="6s" begin="-4s" repeatCount="indefinite"/></circle>
+  <circle cx="740" cy="-5" r="4" fill="#fff"><animate attributeName="cy" from="-5" to="165" dur="7s" begin="-2s" repeatCount="indefinite"/></circle>
+  <circle cx="75" cy="-5" r="2" fill="#fff"><animate attributeName="cy" from="-5" to="165" dur="4s" begin="-1s" repeatCount="indefinite"/></circle>
+  <circle cx="500" cy="-5" r="2" fill="#fff"><animate attributeName="cy" from="-5" to="165" dur="5s" begin="-4s" repeatCount="indefinite"/></circle>
+  <circle cx="770" cy="-5" r="2" fill="#fff"><animate attributeName="cy" from="-5" to="165" dur="4s" begin="-3s" repeatCount="indefinite"/></circle>
+</svg>
