@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=F7D046&center=true&vCenter=true&width=600&lines=Salom!+Men+Jahongir;Frontend+dasturchi+bo'lyapman;Hozir+JavaScript+o'rganyapman;Yangi+yilda+yangi+loyihalar!" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=F7D046&center=true&vCenter=true&width=600&lines=Salom!+Men+Jahongir+Amangeldiev;Frontend+dasturchi+bo'lyapman;Hozir+JavaScriptni+o'rganyapman;Yangi+yilda+yangi+loyihalar!" />
 </p>
 
 <p align="center">
@@ -12,8 +12,8 @@
 
 ## 👋 Men haqimda
 
-- 💻 HTML, CSS va JavaScript bilan veb-saytlar yarataman
-- 📚 Computer Science fanini o'rganaman
+- 💻 HTML, CSS va JavaScript ni puxta organib chiqmoqchiman
+- 📚 Full-stack dasturchiman
 - 🚀 Hozir JavaScript ni chuqur o'rganyapman
 - 🎯 2027 yilda birinchi katta loyihamni tugatmoqchiman
 
@@ -42,6 +42,7 @@
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Amangeldiev-Jahongir&theme=tokyonight&hide_border=true" />
 </p>
+
 
 ## 🐍 Contribution grafigi
 
