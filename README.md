@@ -10,6 +10,17 @@
  <img src="https://raw.githubusercontent.com/Amangeldiev-Jahongir/Amangeldiev-Jahongir/main/snow.svg" width="100%" />
 </p>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Amangeldiev-Jahongir/Amangeldiev-Jahongir/main/card.svg" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Amangeldiev-Jahongir&label=Profile+views&color=0e75b6" />
+  <img src="https://img.shields.io/github/followers/Amangeldiev-Jahongir?label=followers&logo=github&color=8b5cf6" />
+  <img src="https://img.shields.io/badge/Based%20in-Uzbekistan-2dd4bf" />
+</p>
+
+
 ## 👋 Men haqimda
 
 - 💻 HTML, CSS va JavaScript ni puxta organib chiqmoqchiman
